@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>張語恩 Yuen Chang | Digital Card</title>
+  <meta name="description" content="張語恩 Yuen Chang 的個人電子名片，放一些關於她的假資料。">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="particle-field" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark">AL</span>
+      <span data-i18n="brand">張語恩</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#work" data-i18n="navWork">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="header-actions">
+      <button class="pill-button" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span data-i18n="theme">深色</span>
+      </button>
+      <button class="pill-button" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="eyebrow">介面設計 / 互動作品 / 偶爾研究城市裡的聲音</p>
+        <h1 class="hero-title reveal" data-i18n="heroTitle">嗨，我是張語恩，喜歡把怪點子做成真的。</h1>
+        <p class="hero-text reveal" data-i18n="heroText">平常做設計、寫一點前端，也愛把資料、聲音和動畫混在一起，做出看起來有點酷、用起來很順的東西。</p>
+        <div class="hero-actions reveal">
+          <a class="primary-action" href="#contact" data-i18n="ctaContact">找我聊聊</a>
+          <a class="secondary-action" href="#work" data-i18n="ctaExplore">看看我做過什麼</a>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Portrait artwork">
+        <div class="scan-beam" aria-hidden="true"></div>
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <img src="assets/yuen-chang-portrait.png" alt="Futuristic portrait artwork of Yuen Chang" class="portrait">
+        <div class="signal-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="floating-chip chip-one">
+          <span data-i18n="chipOne">互動裝置</span>
+          <strong>42</strong>
+        </div>
+        <div class="floating-chip chip-two">
+          <span data-i18n="chipTwo">實驗專案</span>
+          <strong>18</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Highlights">
+      <div class="ticker-track">
+        <span data-i18n="tickerA">Generative Interface</span>
+        <span>Spatial Audio</span>
+        <span data-i18n="tickerB">Data Storytelling</span>
+        <span>Motion System</span>
+        <span data-i18n="tickerC">Urban Archive</span>
+        <span>Creative Coding</span>
+      </div>
+    </section>
+
+    <section class="section intro-grid" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">一位虛構人物，但生活看起來真的滿忙。</h2>
+      </div>
+      <div class="about-panel glass-panel">
+        <p data-i18n="aboutBody">張語恩喜歡觀察大家怎麼在城市裡生活，也很常把一些日常小東西拿來做成作品。白天她在做介面設計，晚上可能在整理捷運聲、天氣資料，或把老照片改成互動網站。她覺得好的科技不用一直喊自己很厲害，只要讓人自然地想繼續玩下去就夠了。</p>
+        <div class="tag-cloud" aria-label="Creative keywords">
+          <span>UX</span>
+          <span>GSAP</span>
+          <span>Data</span>
+          <span>Sound</span>
+          <span>Motion</span>
+        </div>
+        <div class="stat-row">
+          <div>
+            <strong data-count="9">0</strong>
+            <span data-i18n="statYears">年經驗</span>
+          </div>
+          <div>
+            <strong data-count="36">0</strong>
+            <span data-i18n="statTalks">場分享</span>
+          </div>
+          <div>
+            <strong data-count="128">0</strong>
+            <span data-i18n="statCups">杯冷萃</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-wall" id="work">
+      <div class="section-heading center">
+        <p class="eyebrow" data-i18n="workEyebrow">事蹟與亮點</p>
+        <h2 data-i18n="workTitle">一些她做過、講過，或正在亂想的事。</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card tall">
+          <span>2026</span>
+          <h3 data-i18n="cardOneTitle">夜行資料劇場</h3>
+          <p data-i18n="cardOneBody">把 12 萬筆城市開放資料做成即時畫面，觀眾可以用手機光源改變投影的節奏。</p>
+        </article>
+        <article class="feature-card">
+          <span>Design</span>
+          <h3 data-i18n="cardTwoTitle">透明感設計系統</h3>
+          <p data-i18n="cardTwoBody">幫虛構新創 Nebula Desk 做了一套可以切換深淺色的介面規範。</p>
+        </article>
+        <article class="feature-card accent">
+          <span>Audio</span>
+          <h3 data-i18n="cardThreeTitle">聲音地圖</h3>
+          <p data-i18n="cardThreeBody">收集市場、車站和海邊的聲音，再把它們變成可以點來點去的時間軸。</p>
+        </article>
+        <article class="feature-card wide">
+          <span>Community</span>
+          <h3 data-i18n="cardFourTitle">週三微型工作坊</h3>
+          <p data-i18n="cardFourBody">和設計師、工程師、學生一起用原生 JavaScript，在三小時內做出可以展示的小原型。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="timelineEyebrow">更多資料</p>
+        <h2 data-i18n="timelineTitle">時間線大概長這樣，越後面越忙。</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>2023</time>
+          <p data-i18n="timeOne">被選進「亞洲未來介面 30 人」，順便分享了一些資料視覺和情緒設計的想法。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2024</time>
+          <p data-i18n="timeTwo">做完《雨聲索引》互動網站，把 365 天的雨量變成可以聽的資料作品。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2025</time>
+          <p data-i18n="timeThree">去創意科技節分享怎麼不用框架，也能做出有節奏感的前端動畫。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2026</time>
+          <p data-i18n="timeFour">正在準備個人展《Lightweight Future》，內容會聊 AI、日常工具和一些很私人的記憶。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card">
+        <div class="contact-orbital" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">想聊設計、作品、合作，或只是想約杯咖啡，都可以。</h2>
+        <div class="contact-links">
+          <a href="mailto:hello@yuenchang.example">hello@yuenchang.example</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://line.me" target="_blank" rel="noreferrer">LINE</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
